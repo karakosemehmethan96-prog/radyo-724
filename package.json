@@ -1,0 +1,14 @@
+
+{
+  "name": "radyo-724",
+  "version": "1.0.0",
+  "description": "7/24 canlı Türk radyo botu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@jubbio/core": "latest",
+    "@jubbio/voice": "latest"
+  }
+}
